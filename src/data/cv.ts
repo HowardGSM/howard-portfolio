@@ -93,7 +93,7 @@ export const languages = [
 export const projects = [
   {
     slug: "wialon-smartsheet-integration",
-    title: "Wialon ↔ Smartsheet API Integration",
+    title: "Wialon - Smartsheet API Integration",
     description:
       "Automated operational reporting between two systems — Wialon for live asset monitoring and Smartsheet for reporting — cutting a multi-hour manual process down to seconds.",
     longDescription:
