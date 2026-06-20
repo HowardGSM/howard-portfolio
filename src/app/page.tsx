@@ -27,12 +27,12 @@ export default function Home() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild>
               <Link href="/projects">
-                View projects <ArrowRight className="h-4 w-4" />
+                View projects <ArrowRight className="h-3 w-3" />
               </Link>
             </Button>
             <Button asChild variant="outline">
               <a href="/Howard-Mugassa-CV.pdf" download>
-                Download CV <Download className="h-4 w-4" />
+                Download CV <Download className="h-3 w-3" />
               </a>
             </Button>
           </div>
@@ -40,11 +40,11 @@ export default function Home() {
 
         <div className="relative h-40 w-40 shrink-0 overflow-hidden rounded-sm border border-border sm:h-52 sm:w-52">
           <Image
-            src="/headshot.png"
+            src="/headshot.jpeg"
             alt={profile.name}
             fill
             sizes="208px"
-            className="object-cover grayscale"
+      
             priority
           />
         </div>

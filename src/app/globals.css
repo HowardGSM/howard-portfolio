@@ -2,20 +2,20 @@
 
 :root {
   /* Base */
-  --background: #0b0f14;
-  --surface: #131922;
-  --surface-raised: #1a212c;
-  --border: #232b37;
+  --background: #f8fbff;
+  --surface: #ffffff;
+  --surface-raised: #f2f7fc;
+  --border: #d7e2ee;
 
   /* Text */
-  --foreground: #e8edf2;
-  --muted: #8b97a8;
+  --foreground: #0f172a;
+  --muted: #5f6f82;
 
   /* Signal accents */
-  --amber: #ff8a3d;
-  --amber-dim: #c2691f;
-  --cyan: #4fd8c4;
-  --red-signal: #ff5c5c;
+  --amber: #c96d18;
+  --amber-dim: #9e5714;
+  --cyan: #138f8a;
+  --red-signal: #d94c4c;
 }
 
 @theme inline {
@@ -36,9 +36,19 @@
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  background-image:
+    linear-gradient(180deg, #fcfeff 0%, #f4f8fd 100%),
+    radial-gradient(circle at top left, rgba(201, 109, 24, 0.06), transparent 34%),
+    radial-gradient(circle at top right, rgba(19, 143, 138, 0.06), transparent 28%);
   color: var(--foreground);
   font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  color-scheme: light;
+  background-attachment: fixed;
+}
+
+html {
+  background-color: var(--background);
 }
 
 /* Subtle scanline / grid texture for the monitoring-console feel */

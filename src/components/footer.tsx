@@ -29,7 +29,7 @@ export function Footer() {
   }, []);
 
   return (
-    <footer className="mt-auto border-t border-border">
+    <footer className="mt-auto border-t border-border/80 bg-white/70">
       <div className="mx-auto flex max-w-5xl flex-col gap-3 px-6 py-6 font-mono text-[11px] uppercase tracking-wider text-muted sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-2">
           <span className="relative flex h-2 w-2">

@@ -15,7 +15,7 @@ export function Nav() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-border/80 bg-white/85 backdrop-blur-md">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link
           href="/"
@@ -35,7 +35,7 @@ export function Nav() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "rounded-sm px-3 py-2 font-mono text-xs uppercase tracking-wider transition-colors",
+                  "rounded-sm px-3 py-2 font-mono text-xs uppercase tracking-wider transition-colors hover:bg-surface",
                   active
                     ? "text-amber"
                     : "text-muted hover:text-foreground"
