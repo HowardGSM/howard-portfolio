@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  /* Base */
+  --background: #0b0f14;
+  --surface: #131922;
+  --surface-raised: #1a212c;
+  --border: #232b37;
+
+  /* Text */
+  --foreground: #e8edf2;
+  --muted: #8b97a8;
+
+  /* Signal accents */
+  --amber: #ff8a3d;
+  --amber-dim: #c2691f;
+  --cyan: #4fd8c4;
+  --red-signal: #ff5c5c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-border: var(--border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-amber: var(--amber);
+  --color-amber-dim: var(--amber-dim);
+  --color-cyan: var(--cyan);
+  --color-red-signal: var(--red-signal);
+
+  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Subtle scanline / grid texture for the monitoring-console feel */
+.grid-texture {
+  background-image:
+    linear-gradient(to right, var(--border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  opacity: 0.35;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
